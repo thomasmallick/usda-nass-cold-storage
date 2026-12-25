@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-25",
+    "updated": "2026-12-25",
     "source": "USDA NASS Cold Storage report (manual seed) + Quick Stats API",
     "units": "1000 lb",
     "note": "Values in 1000 lb. Dashboard multiplies by 1000 for display. Run scripts/fetch-usda.py --backfill 60 to populate historical snapshots."
@@ -2029,6 +2029,44 @@
         "peas_green": 200057,
         "spinach": 19217,
         "broccoli": 16206
+      }
+    },
+    {
+      "observationDate": "2026-11-30",
+      "commodities": {
+        "butter": 213322,
+        "american_cheese": 805237,
+        "swiss_cheese": 22291,
+        "other_natural_cheese": 614462,
+        "total_natural_cheese": 1441990,
+        "total_chicken": 808323,
+        "total_turkey": 157541,
+        "total_frozen_poultry": 967626,
+        "total_frozen_fruit": 1303738,
+        "total_frozen_vegetables": 2278394,
+        "total_frozen_potatoes": 1227825,
+        "total_beef": 436655,
+        "pork_bellies": 37330,
+        "total_pork": 344522,
+        "total_frozen_red_meat": 797862,
+        "pork_hams": 62106,
+        "pork_ribs": 69471,
+        "pork_loins": 36135,
+        "pork_butts": 21969,
+        "pork_trimmings": 33804,
+        "beef_boneless": 396325,
+        "beef_bone_in": 40330,
+        "strawberries": 175319,
+        "blueberries": 250328,
+        "raspberries": 61246,
+        "cherries_tart": 29133,
+        "sweet_corn_cut": 563464,
+        "sweet_corn_cob": 405685,
+        "beans_green": 207844,
+        "carrots": 95793,
+        "peas_green": 168526,
+        "spinach": 20609,
+        "broccoli": 14667
       }
     }
   ]
